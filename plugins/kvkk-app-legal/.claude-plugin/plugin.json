@@ -1,0 +1,14 @@
+{
+  "name": "kvkk-app-legal",
+  "version": "1.0.0",
+  "description": "Scan your app's code for the data it collects, then draft a KVKK/GDPR-oriented privacy policy, terms of use (TR + EN), a GitHub Pages site, App Store / Google Play privacy answers and a pre-release checklist. Not legal advice.",
+  "author": {
+    "name": "Seray Fırıncıoğulları",
+    "url": "https://github.com/serayfirinciogullari"
+  },
+  "homepage": "https://github.com/serayfirinciogullari/kvkk-app-legal",
+  "repository": "https://github.com/serayfirinciogullari/kvkk-app-legal",
+  "license": "MIT",
+  "keywords": ["kvkk", "gdpr", "privacy-policy", "app-store", "google-play", "legal"],
+  "skills": "./skills/"
+}

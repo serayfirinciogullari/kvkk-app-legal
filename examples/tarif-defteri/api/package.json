@@ -1,0 +1,11 @@
+{
+  "name": "tarif-defteri-api",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^5.1.0",
+    "openai": "^6.1.0",
+    "@supabase/supabase-js": "^2.58.0",
+    "resend": "^6.1.0",
+    "@sentry/node": "^10.17.0"
+  }
+}

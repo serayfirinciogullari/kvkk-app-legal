@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: tarif-defteri-api
+    runtime: node
+    region: frankfurt

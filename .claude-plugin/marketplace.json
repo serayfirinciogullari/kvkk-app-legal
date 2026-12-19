@@ -1,0 +1,18 @@
+{
+  "name": "kvkk-app-legal",
+  "owner": {
+    "name": "Seray Fırıncıoğulları",
+    "url": "https://github.com/serayfirinciogullari"
+  },
+  "metadata": {
+    "description": "Draft KVKK/GDPR-oriented privacy policy, terms of use and App Store / Google Play privacy answers based on your app's code. Not legal advice."
+  },
+  "plugins": [
+    {
+      "name": "kvkk-app-legal",
+      "source": "./plugins/kvkk-app-legal",
+      "description": "Scan your app's code for the data it collects, then draft a KVKK/GDPR-oriented privacy policy, terms of use (TR + EN), a GitHub Pages site, store privacy answers and a release checklist. Not legal advice.",
+      "category": "productivity"
+    }
+  ]
+}

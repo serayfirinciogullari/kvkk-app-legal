@@ -1,0 +1,12 @@
+{
+  "app_name": "Tarif Defteri",
+  "tagline": {"tr": "Tariflerini kaydet, paylaş, ne pişireceğini sor.", "en": "Save and share recipes."},
+  "contact_email": "kvkk@tarifdefteri.example",
+  "accent": "#C2410C",
+  "pages": [
+    {"lang": "tr", "slug": "gizlilik", "title": "Gizlilik Politikası", "src": "tr/gizlilik-politikasi.md"},
+    {"lang": "tr", "slug": "kosullar", "title": "Kullanım Koşulları", "src": "tr/kullanim-kosullari.md"},
+    {"lang": "en", "slug": "privacy", "title": "Privacy Policy", "src": "en/privacy-policy.md"},
+    {"lang": "en", "slug": "terms", "title": "Terms of Use", "src": "en/terms-of-use.md"}
+  ]
+}

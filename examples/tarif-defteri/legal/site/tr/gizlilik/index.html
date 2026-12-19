@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gizlilik Politikası · Tarif Defteri</title>
+<style>
+:root{--bg:#F7F8FA;--surface:#FFF;--ink:#0F1B2E;--muted:#55637A;--border:#E4E7EC;--accent:#C2410C;--soft:#EEF1F6}
+@media (prefers-color-scheme:dark){:root{--bg:#0C1526;--surface:#16233F;--ink:#EAF0FB;--muted:#93A2BE;--border:#24304A;--soft:#1D2C4D;--accent:color-mix(in srgb,#C2410C 55%,#fff)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 18px 72px}
+h1,h2{line-height:1.25;letter-spacing:-.01em}
+h1{font-size:30px;margin:12px 0 4px}
+h2{font-size:20px;margin:34px 0 8px}
+em{color:var(--muted);font-style:normal;font-size:14px}
+a{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;padding-bottom:14px;border-bottom:1px solid var(--border)}
+nav a{font-weight:600;text-decoration:none}
+nav .lang{margin-left:auto;color:var(--muted)}
+.wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;background:var(--surface);margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:var(--soft)}
+tr:last-child td{border-bottom:0}
+@media (max-width:600px){table{min-width:600px}main{padding:22px 14px 56px}h1{font-size:25px}}
+.cards a{display:block;padding:14px 16px;margin:10px 0;border:1px solid var(--border);border-radius:12px;background:var(--surface);text-decoration:none;font-weight:600}
+</style></head>
+<body><main><nav><a href="../../tr/gizlilik/">Gizlilik Politikası</a><a href="../../tr/kosullar/">Kullanım Koşulları</a><a class="lang" href="../../en/privacy/">EN</a></nav>
+<h1>Tarif Defteri Gizlilik Politikası ve Aydınlatma Metni</h1>
+<p><em>Son güncelleme: 19 Aralık 2026</em></p>
+<p>Bu metin, Tarif Defteri uygulamasının ("Uygulama") hangi kişisel verilerini topladığını, neden ve hangi hukuki sebeple işlediğini, kimlerle paylaştığını ve haklarını açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) md. 10 kapsamındaki aydınlatma metni olarak da geçerlidir.</p>
+<p><strong>Veri sorumlusu:</strong> Örnek Geliştirici · <strong><a href="mailto:kvkk@tarifdefteri.example">kvkk@tarifdefteri.example</a></strong></p>
+<h2>1. Topladığımız veriler ve neden</h2>
+<div class="wrap"><table><thead><tr><th>Veri</th><th>Ne zaman</th><th>Neden (amaç)</th><th>Hukuki sebep</th></tr></thead><tbody><tr><td>Ad, e-posta</td><td>Apple veya Google ile giriş yaptığında</td><td>Hesabını oluşturmak ve giriş yapabilmen için</td><td>Sözleşmenin kurulması ve ifası (md. 5/2-c)</td></tr><tr><td>Paylaştığın tarifler, fotoğraflar ve yorumlar</td><td>Tarif veya yorum paylaştığında</td><td>Diğer kullanıcıların görebilmesi için</td><td>Sözleşmenin ifası (md. 5/2-c)</td></tr><tr><td>"Ne pişirsem?" ekranına yazdıkların ve eklediğin fotoğraf</td><td>Bu özelliği kullandığında</td><td>Sana tarif önermek için (bkz. madde 3)</td><td>Açık rıza (md. 5/1)</td></tr><tr><td>Bildirim (push) anahtarı</td><td>Bildirimlere izin verdiğinde</td><td>Yorum ve beğeni bildirimi göndermek için</td><td>Sözleşmenin ifası (md. 5/2-c)</td></tr><tr><td>E-posta adresi (haftalık bülten için)</td><td>Ayarlardan bülteni açtığında</td><td>Haftalık tarif e-postası göndermek için</td><td>Açık rıza (md. 5/1)</td></tr><tr><td>Hata kayıtları (cihaz modeli, işletim sistemi sürümü, hata anı)</td><td>Uygulama çöktüğünde</td><td>Hataları bulup düzeltmek için</td><td>Meşru menfaat (md. 5/2-f)</td></tr></tbody></table></div>
+<p>Reklam amaçlı takip yapmıyoruz. Verilerini satmıyoruz.</p>
+<p><strong>Cihaz izinleri:</strong></p>
+<ul><li>Kamera ve fotoğraf galerisi: yalnızca yemek fotoğrafı çekerken veya seçerken istenir. Seçtiğin fotoğraf, tarifini paylaştığında veya "Ne pişirsem?" ekranına eklediğinde sunucuya gönderilir.</li><li>Bildirimler: izin vermezsen Uygulama bildirimsiz çalışır.</li></ul>
+<h2>2. Verileri paylaştığımız hizmet sağlayıcılar</h2>
+<p>Verilerini yalnızca Uygulamanın çalışması için gereken hizmet sağlayıcılarla, gerektiği kadar paylaşırız:</p>
+<div class="wrap"><table><thead><tr><th>Hizmet sağlayıcı</th><th>Ne için</th><th>Konum</th></tr></thead><tbody><tr><td>Supabase</td><td>Hesaplar, veritabanı ve fotoğraf depolama</td><td>Almanya (Frankfurt)</td></tr><tr><td>Render</td><td>Sunucu barındırma</td><td>Almanya (Frankfurt)</td></tr><tr><td>OpenAI</td><td>Tarif önerisi (yalnızca "Ne pişirsem?" kullanıldığında)</td><td>ABD</td></tr><tr><td>Apple ve Google</td><td>O yöntemle giriş yaptığında kimlik doğrulama</td><td>ABD</td></tr><tr><td>Expo, Apple Push Notification Service, Firebase Cloud Messaging</td><td>Bildirim iletimi</td><td>ABD</td></tr><tr><td>Resend</td><td>Haftalık bülten e-postası (yalnızca açtıysan)</td><td>ABD</td></tr><tr><td>Sentry</td><td>Hata kayıtları</td><td>ABD</td></tr></tbody></table></div>
+<p>Paylaştığın tarifleri ve yorumları Uygulamanın diğer kullanıcıları görebilir.</p>
+<h2>3. Yapay zekâ özellikleri</h2>
+<p>"Ne pişirsem?" özelliğini kullandığında şu veriler <strong>OpenAI</strong> (ABD) sunucularına gönderilir:</p>
+<ul><li>bu ekrana yazdığın metin (ör. elindeki malzemeler),</li><li>eklediysen bir yemek fotoğrafı.</li></ul>
+<p>Bu veriler yalnızca sana tarif önermek için işlenir. Özelliği ilk kullanışında senden ayrıca onay istenir; onay vermezsen Uygulamanın geri kalanını kullanmaya devam edebilirsin.</p>
+<h2>4. Yurt dışına aktarım</h2>
+<p>Hizmet sağlayıcılarımızın sunucuları Türkiye dışındadır (Almanya ve ABD). Bu nedenle kişisel verilerin yurt dışına aktarılır. Aktarım, KVKK md. 9'da sayılan şartlara uygun olarak yapılır.</p>
+<h2>5. Saklama süresi ve hesap silme</h2>
+<p>Verilerini hesabın açık olduğu sürece saklarız. Hesabını <strong>Profil → Ayarlar → Hesabı sil</strong> adımlarıyla uygulama içinden silebilirsin. Hesabın hemen kapatılır; tariflerin, yorumların, fotoğrafların ve hesap bilgilerin 30 gün içinde silinir. Yedeklerdeki kopyalar en geç 30 gün sonra yedek döngüsüyle birlikte silinir.</p>
+<h2>6. Hakların (KVKK md. 11)</h2>
+<p>KVKK md. 11 uyarınca şu haklara sahipsin:</p>
+<ul><li>kişisel verilerinin işlenip işlenmediğini öğrenme ve işlenmişse bilgi talep etme,</li><li>işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,</li><li>yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,</li><li>eksik veya yanlış işlenmişse düzeltilmesini isteme,</li><li>KVKK md. 7 şartları çerçevesinde silinmesini veya yok edilmesini isteme,</li><li>düzeltme ve silme işlemlerinin, verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme,</li><li>münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhine bir sonuç çıkmasına itiraz etme,</li><li>kanuna aykırı işleme nedeniyle zarara uğrarsan zararın giderilmesini talep etme.</li></ul>
+<p>Bu hakları kullanmak için <strong><a href="mailto:kvkk@tarifdefteri.example">kvkk@tarifdefteri.example</a></strong> adresine yazabilirsin. Talebini en geç 30 gün içinde ücretsiz olarak sonuçlandırırız.</p>
+<p>Avrupa Birliği'nde yaşıyorsan GDPR kapsamındaki erişim, düzeltme, silme, işlemeyi kısıtlama, itiraz ve veri taşınabilirliği haklarını da aynı adresten kullanabilir, bulunduğun ülkenin veri koruma otoritesine şikâyette bulunabilirsin.</p>
+<h2>7. Güvenlik</h2>
+<p>Uygulama ile sunucu arasındaki tüm trafik HTTPS ile şifrelenir. Oturum anahtarları cihazında güvenli depolamada tutulur. Hata kayıtlarında IP adresi saklanmaz.</p>
+<h2>8. Çocuklar</h2>
+<p>Tarif Defteri, 13 yaşından küçüklere yönelik değildir ve onlardan bilerek veri toplamaz.</p>
+<h2>9. Değişiklikler</h2>
+<p>Bu metni güncellersek tarihini değiştiririz. Önemli değişiklikleri Uygulama içinde duyururuz.</p>
+<h2>10. İletişim</h2>
+<p><strong>Örnek Geliştirici</strong> · <strong><a href="mailto:kvkk@tarifdefteri.example">kvkk@tarifdefteri.example</a></strong></p>
+</main></body></html>

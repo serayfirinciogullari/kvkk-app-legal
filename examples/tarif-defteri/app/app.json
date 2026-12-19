@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Tarif Defteri",
+    "slug": "tarif-defteri",
+    "plugins": [
+      "expo-router",
+      ["expo-camera", {"cameraPermission": "Tarif Defteri, yemeğinin fotoğrafını çekebilmen için kameraya erişim istiyor."}],
+      ["expo-image-picker", {"photosPermission": "Tarif Defteri, galeriden yemek fotoğrafı seçebilmen için erişim istiyor."}],
+      "expo-notifications"
+    ],
+    "android": {"permissions": ["CAMERA"]}
+  }
+}
